@@ -1,0 +1,11 @@
+job_id,title,company,type,location,skills
+1,Data Science Intern,Sample Analytics,Internship,Pune,python;pandas;numpy;machine learning;sql;statistics
+2,ML Intern,Demo AI Labs,Internship,Ahmedabad,python;scikit-learn;machine learning;numpy;git
+3,Data Analyst Fresher,Example Insights,Fresher,Surat,sql;excel;power bi;python;statistics
+4,NLP Intern,Sample Text Tech,Internship,Remote,python;nlp;spacy;tf-idf;machine learning
+5,Python Developer Fresher,Demo Soft,Fresher,Vadodara,python;flask;sql;git
+6,Web Developer Intern,Example Webworks,Internship,Remote,html;css;javascript;react;git
+7,AI Engineer Fresher,Sample Neural,Fresher,Bengaluru,python;deep learning;tensorflow;generative ai;fastapi
+8,Java Developer Fresher,Demo Systems,Fresher,Mumbai,java;sql;oops;git
+9,Business Analyst Intern,Example Consulting,Internship,Pune,excel;sql;power bi;communication
+10,Computer Vision Intern,Sample Vision,Internship,Hyderabad,python;opencv;deep learning;pytorch
